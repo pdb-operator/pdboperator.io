@@ -935,8 +935,25 @@
   animation: glowDrift 12s ease-in-out infinite;
 }
 
+.communityGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 26rem);
+  gap: 4rem;
+  align-items: center;
+}
+
 .communityInner {
   max-width: 52rem;
+}
+
+.communityArt {
+  justify-self: end;
+}
+
+.communityArt img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .community .eyebrow {
@@ -976,6 +993,16 @@
   .heroGrid {
     grid-template-columns: minmax(0, 1fr);
     gap: 3rem;
+  }
+
+  .communityGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 3rem;
+  }
+
+  .communityArt {
+    justify-self: start;
+    max-width: 22rem;
   }
 
   .layer {

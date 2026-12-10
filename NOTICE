@@ -1,0 +1,14 @@
+PDB Operator Website
+Copyright 2026 The PDB Operator Authors
+
+This product includes software developed by The PDB Operator Authors,
+licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party assets bundled in this repository are NOT covered by the
+Apache License, Version 2.0, and remain under their own terms:
+
+  static/img/illustrations/
+    Technology illustrations by Storyset (https://storyset.com/technology),
+    used under the Storyset license (https://storyset.com/terms).
+    Attribution is provided in the site footer. These files may not be
+    redistributed as standalone assets.

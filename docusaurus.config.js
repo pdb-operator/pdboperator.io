@@ -163,6 +163,15 @@ const config = {
               },
             ],
           },
+          {
+            title: 'Acknowledgements',
+            items: [
+              {
+                label: 'Technology illustrations by Storyset',
+                href: 'https://storyset.com/technology',
+              },
+            ],
+          },
         ],
         copyright: `Copyright ${new Date().getFullYear()} The PDB Operator Authors. Licensed under Apache 2.0.`,
       },

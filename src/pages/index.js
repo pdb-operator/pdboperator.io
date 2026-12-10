@@ -720,7 +720,7 @@ function Community() {
   return (
     <section className={styles.community}>
       <div className={styles.communityGlow} aria-hidden="true" />
-      <div className="container">
+      <div className={clsx('container', styles.communityGrid)}>
         <Reveal className={styles.communityInner}>
           <Eyebrow>Open source</Eyebrow>
           <SectionTitle lead="Genuinely open." trail="Community driven." />
@@ -738,6 +738,9 @@ function Community() {
               Join #pdb-operator
             </Link>
           </div>
+        </Reveal>
+        <Reveal className={styles.communityArt}>
+          <img src="/img/illustrations/server.svg" alt="" width="480" height="400" loading="lazy" />
         </Reveal>
       </div>
     </section>
