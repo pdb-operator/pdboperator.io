@@ -7,7 +7,7 @@ title: Roadmap
 
 Planned development for PDB Operator. Priorities may shift based on community feedback and contributions.
 
-The current release is **v0.5.3**. Everything below it is shipped; v0.6.0 onward is planned.
+The current release is **v0.5.4**. Everything below it is shipped; v0.6.0 onward is planned.
 
 ## v0.1.0 - Initial Release ✅
 
@@ -90,6 +90,11 @@ The current release is **v0.5.3**. Everything below it is shipped; v0.6.0 onward
 
 - [x] Go 1.26.12 and `golang.org/x/net` v0.64.0 for the `net/http`, `crypto/x509` and `x/net` advisories, including GO-2026-7052 and GO-2026-7051
 - [x] Kubernetes libraries v0.37.3 and controller-runtime v0.25.3
+
+## v0.5.4 - Maintenance Window Fix ✅
+
+- [x] Relax and restore the PDBs of idle workloads at maintenance window boundaries
+- [x] Kubernetes libraries v0.37.4 and OpenTelemetry v1.48.0
 
 ## v0.6.0 - Advanced Workloads & Policy
 
